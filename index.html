@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minha Agenda</h1>
+        
+        <!-- Formulário para adicionar/editar contato -->
+        <div class="form-container">
+            <h2 id="form-title">Adicionar Contato</h2>
+            <form id="contact-form">
+                <input type="hidden" id="contact-id">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefone:</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email">
+                </div>
+                <div class="form-group">
+                    <label for="address">Endereço:</label>
+                    <input type="text" id="address">
+                </div>
+                <div class="button-group">
+                    <button type="submit" id="save-btn">Salvar</button>
+                    <button type="button" id="cancel-btn" style="display: none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Lista de contatos -->
+        <div class="contacts-container">
+            <h2>Meus Contatos</h2>
+            <div class="search-container">
+                <input type="text" id="search" placeholder="Buscar contatos...">
+            </div>
+            <div id="contacts-list">
+                <!-- Os contatos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de confirmação -->
+    <div id="confirm-modal" class="modal">
+        <div class="modal-content">
+            <p>Tem certeza que deseja excluir este contato?</p>
+            <div class="modal-buttons">
+                <button id="confirm-yes">Sim</button>
+                <button id="confirm-no">Não</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
